@@ -1,0 +1,16 @@
+{
+  "provider": "gemini",
+  "apiKey": "PASTE_KEY_HERE",
+  "model": "",
+  "baseUrl": "",
+  "requestTimeoutSeconds": 120,
+  "blocksPerTick": 2,
+  "maxBlocks": 4000,
+  "maxDimension": 32,
+  "maxActiveBuilds": 3,
+  "requestCooldownSeconds": 5,
+  "buildCooldownSeconds": 60,
+  "restrictRareBlocks": true,
+  "extraBlacklist": [],
+  "spawnInVillages": true
+}

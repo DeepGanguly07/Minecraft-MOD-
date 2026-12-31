@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "architectvillager",
+  "version": "${version}",
+  "name": "Architect Villager",
+  "description": "A red-robed Master Builder villager who designs and builds for you.",
+  "license": "MIT",
+  "icon": "assets/architectvillager/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.architectvillager.ArchitectMod"],
+    "client": ["dev.architectvillager.client.ArchitectClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
